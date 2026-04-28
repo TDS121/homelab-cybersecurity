@@ -1,0 +1,21 @@
+# Passwords, keys, and secrets
+*.key
+*.pem
+*.env
+.env
+
+# SSH private keys
+id_rsa
+id_ed25519
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# VM files
+*.qcow2
+*.vmdk
+*.iso
